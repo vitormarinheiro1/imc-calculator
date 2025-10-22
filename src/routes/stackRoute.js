@@ -8,7 +8,7 @@ export default function StackRoutes() {
     return (
         <Stack.Navigator>
             <Stack.Screen
-                name='CalculoIMC'
+                name='Calculadora IMC'
                 component={CalculoIMC}
             />
         </Stack.Navigator>
